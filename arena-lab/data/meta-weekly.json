@@ -1,8 +1,8 @@
 {
-  "version": "2026-11-23",
-  "reviewedAt": "2026-11-23",
-  "nextReviewPlanned": "2026-11-30",
-  "status": "Post-DLR presencial: LAIC São Paulo 20–22/11 terminado, 2646 Máster. Ganó N's Zoroark; Dragapult sigue a batir (784/2646, 152/474 Day2, 5/8 Top8).",
+  "version": "2026-11-30",
+  "reviewedAt": "2026-11-30",
+  "nextReviewPlanned": "2026-12-07",
+  "status": "Slowking campeón Stuttgart (2698 Masters); lista campeona aún no verificada. Dragapult a batir. Base Gdańsk provisional.",
   "format": "Pokémon TCG Estándar · No Pocket",
   "deltaReign": {
     "releaseDate": "2026-11-06",
@@ -53,7 +53,7 @@
       "title": "City League JP, resumen semanal (Top16)",
       "url": "https://www.pokemoncard151.com/chronicle.php?p=city-weekly-2026-11-02"
     },
-    "note": "Corte 02–08/11 conservado solo como histórico; City Leagues 15/11 publicadas, pero no hay consolidación verificable 16–22/11. Japón no es muestra equivalente al pool presencial occidental."
+    "note": "Histórico; sin agregado nuevo auditado."
   },
   "online": {
     "event": "RDG! November Elite Qualifier",
@@ -93,7 +93,7 @@
       "title": "RDG! November Elite Qualifier",
       "url": "https://cardboardalpha.com/pokemon/tournaments/rdg-november-elite-qualifier-6a69081652c24ac2da64eb2a"
     },
-    "comparison": "Se conserva RDG 15/11 como referencia online DLR; no hay agregado completo y auditado 16–22/11 para winrates/Top Cut, por lo que no se infiere tendencia nueva."
+    "comparison": "Histórico; sin agregado semanal auditado."
   },
   "inPerson": {
     "recent": {
@@ -138,6 +138,19 @@
       }
     },
     "latest": {
+      "event": "Regional Stuttgart",
+      "dates": "2026-11-28/2026-11-29",
+      "players": 2698,
+      "winner": "Slowking — Leander Andreichuk 15-2-1",
+      "runnerUp": "Ye Wang Chen",
+      "dragapult": {
+        "fieldShare": 20.8,
+        "conversionDay2": 27.2
+      },
+      "source": "https://www.pokenews.it/gcc-pokemon-stoccarda-leander-andreichuk-vince-slowking-en/",
+      "caution": "Top cut completo, winrates y lista campeona pendientes."
+    },
+    "previous": {
       "event": "LAIC 2026–27 São Paulo",
       "dates": "2026-11-20/2026-11-22",
       "players": 2646,
@@ -184,19 +197,14 @@
   },
   "summary": [
     {
-      "title": "QUÉ JUGAR: N's Zoroark ex / Zekrom de N (Vinícius Fernandez)",
-      "evidence": "Campeón LAIC São Paulo 20–22/11, 2646 Máster, 15-1-2. Lista 60 17/35/8 de Limitless.",
-      "confidence": "Media-alta elección; lista jugada en evento sancionado DLR; verificar impresión física de cada carta y erratas antes de registrar."
+      "title": "QUÉ JUGAR: Slowking",
+      "evidence": "Campeón Stuttgart 2698 Masters, 15-2-1; lista exacta pendiente",
+      "confidence": "Media-alta arquetipo; lista Gdańsk provisional"
     },
     {
-      "title": "MAZO A BATIR: Dragapult ex",
-      "evidence": "LAIC 784/2646 field (29.63%), 152/474 Day2 (32.07%), 152/784=19.39% conversión Day2; 5/8 Top8 y 6/16 Top16.",
-      "confidence": "Alta en presencia y resultados, no existe WR de matchups individual validado."
-    },
-    {
-      "title": "ANTIMETA: Crustle y Talonflame Dusknoir",
-      "evidence": "Crustle 77 field, 24 Day2 (31.17%) y 2 Top16; Talonflame Dusknoir 2 Day2 y finalista, campo muy pequeño.",
-      "confidence": "Media-baja por tamaño de muestra y sesgo de selección."
+      "title": "MAZO A BATIR: Dragapult",
+      "evidence": "Stuttgart 20.8% field, 27.2% conversión Day2; LAIC 5/8 Top8",
+      "confidence": "Alta prioridad, WR pendiente"
     }
   ],
   "sources": [
@@ -227,6 +235,14 @@
     {
       "title": "Limitless Play online",
       "url": "https://play.limitlesstcg.com/tournaments/"
+    },
+    {
+      "title": "Stuttgart campeón",
+      "url": "https://www.pokenews.it/gcc-pokemon-stoccarda-leander-andreichuk-vince-slowking-en/"
+    },
+    {
+      "title": "Stuttgart metagame",
+      "url": "https://poketrainingcamp.com/artigos/em-alta-2026-11-29/"
     }
   ],
   "validation": {
@@ -237,7 +253,7 @@
     "source": "https://community.pokemon.com/en-us/discussion/22216/pokemon-tcg-product-legality-update",
     "notionCatalog": "https://app.notion.com/p/40c5f543d14e81049a81f6e0168efd85",
     "notionAtlas": "https://app.notion.com/p/40c5f543d14e81929dd9f7d121a1c0ff",
-    "notes": "Zoroark del campeón es una lista íntegra de 60 registrada en LAIC sancionado en formato TEF–DLR; elegibilidad de su configuración demostrada por participación. Verificar impresión física exacta, promos, reimpresiones, erratas y modificaciones de organizador antes de inscribir. Catálogo y Atlas NEXO fechados 02/11 y NO incorporan DLR todavía. Energías Oscuras básicas legales sin importar impresión."
+    "notes": "Catálogo y Atlas consultados, corte 02/11. Auditoría de impresiones, promos y erratas pendiente."
   },
-  "comparisonToPrevious": "16/11: Slowking pre-DLR condicional y Dragapult a batir, LAIC pendiente. 23/11: LAIC 2646 confirmado, N's Zoroark campeón y recomendado; Dragapult 5 Top8 y ~30% field. Crustle confirma conversión a Day2 elevada 24/77, Talonflame Dusknoir finalista. DLR ya legal desde 20/11."
+  "comparisonToPrevious": "Zoroark → Slowking; Dragapult permanece. Stuttgart 20.8% field y 27.2% Day2 frente a 29.6% y 19.4% LAIC."
 }
