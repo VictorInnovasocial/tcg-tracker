@@ -1,163 +1,170 @@
 {
-  "version": "2026-11-23",
-  "reviewedAt": "2026-11-23",
-  "status": "RECOMENDADO: N's Zoroark ex / Zekrom de N, Vinícius Fernandez, campeón LAIC 2646 jugadores. DLR legal presencial desde 20/11; lista exacta 60 de evento sancionado, comprobar impresiones y erratas al inscribir.",
+  "version": "2026-11-30",
+  "reviewedAt": "2026-11-30",
+  "status": "Slowking campeón Stuttgart (2698 Masters); lista campeona aún no verificada. Dragapult a batir. Base Gdańsk provisional.",
   "featured": {
-    "id": "ns-zoroark-laic-2026",
-    "name": "N'S ZOROARK EX / ZEKROM DE N — Vinícius Fernandez, LAIC 1.º",
-    "focus": "Presencial occidental TEF–DLR 23–29/11",
-    "archetype": "N's Zoroark ex / N's Zekrom / Munkidori / Pecharunt ex",
-    "evidence": "LAIC São Paulo 20–22/11/2026, 2646 Masters, campeón 15-1-2; 247 Zoroark field, 47 Day2.",
-    "confidence": "Media-alta para elección; un evento grande post-DLR, matchups individuales sin WR auditado.",
+    "id": "slowking-gdansk-andreichuk-provisional",
+    "name": "Slowking / Mega Kangaskhan ex — Andreichuk, Gdańsk (base provisional)",
+    "focus": "30/11–06/12 presencial post-DLR",
+    "archetype": "Slowking",
+    "evidence": "Andreichuk campeón Stuttgart 15-2-1, 2698 Masters; lista Stuttgart pendiente.",
+    "confidence": "Media-alta arquetipo; lista provisional",
     "why": [
-      "Ganó primer Internacional presencial con DLR legal, 2646 jugadores, sobre campo dominado por Dragapult.",
-      "Lista de 60 confirmada por Limitless del campeón, sin impresiones especiales 30C que requieran equivalencia.",
-      "Robo/descartes de Zoroark, N's PP Up, Zekrom de N como ataque copiable, Pecharunt para movilidad y varios Estadios."
+      "Campeón Stuttgart y arquetipo campeón Gdańsk",
+      "Atacante de un Premio y copia de Kyurem"
     ],
     "risks": [
-      "Dragapult sigue representando ~30% y puede castigar Zorua y motores en Banca.",
-      "No convertir el campeonato de un jugador en WR global ni afirmar favorable matchup Dragapult.",
-      "Mazo de evolución y secuenciación; Pecharunt/Fezandipiti ex pueden abrir ruta de Premios.",
-      "Revisar impresión física y erratas; Catálogo NEXO 02/11 desactualizado para DLR."
+      "Lista campeona no publicada en fuentes consultadas",
+      "Auditoría individual de legalidad pendiente"
     ],
     "gameplan": [
-      "Contra Dragapult, presión temprana sobre Dreepy/Drakloak y minimizar múltiples KOs por contadores.",
-      "Contra Basic Box, calcular rutas de Premios y restricciones de daño de cada atacante.",
-      "Contra Crustle, no depender de un solo atacante ex: confirmar interacción exacta antes de inscribir.",
-      "Contra Slowking, interrumpir preparación de top deck y robar a ritmo constante.",
-      "Contra Talonflame Dusknoir, proteger Banca y planear intercambio de Premios con explosiones de daño."
+      "Dragapult: gestionar daño distribuido",
+      "Zoroark: presionar evoluciones",
+      "Crustle: atacantes sin regla",
+      "Basic Box: rutas de premios",
+      "Mega Lucario: gestionar intercambio"
     ],
     "source": {
-      "title": "Vinícius Fernandez, 1.º LAIC São Paulo — 60 cartas",
-      "url": "https://www.limitlesstcg.com/decks/list/31359"
+      "title": "Andreichuk Gdańsk 113.º, 60 cartas",
+      "url": "https://pokecardsdatabase.com/decks/metagame/29714"
     },
     "sections": [
       {
         "name": "Pokemon",
-        "count": 17,
+        "count": 20,
         "cards": [
           {
-            "name": "N's Zorua",
-            "qty": 4
+            "qty": 4,
+            "name": "Slowpoke SCR 57"
           },
           {
-            "name": "N's Zoroark ex",
-            "qty": 4
+            "qty": 3,
+            "name": "Slowking SCR 58"
           },
           {
-            "name": "Munkidori",
-            "qty": 2
+            "qty": 3,
+            "name": "Mega Kangaskhan ex MEG 104"
           },
           {
-            "name": "N's Zekrom",
-            "qty": 2
+            "qty": 2,
+            "name": "Latias ex SSP 76"
           },
           {
-            "name": "Pecharunt ex",
-            "qty": 2
+            "qty": 2,
+            "name": "Kyurem SFA 47"
           },
           {
-            "name": "Meowth ex",
-            "qty": 1
+            "qty": 1,
+            "name": "Metagross CRI 61"
           },
           {
-            "name": "Fezandipiti ex",
-            "qty": 1
+            "qty": 1,
+            "name": "Zeraora DRI 78"
           },
           {
-            "name": "Budew",
-            "qty": 1
+            "qty": 1,
+            "name": "Meowth ex POR 62"
+          },
+          {
+            "qty": 1,
+            "name": "Lillie's Clefairy ex JTG 56"
+          },
+          {
+            "qty": 1,
+            "name": "Fezandipiti ex ASC 142"
+          },
+          {
+            "qty": 1,
+            "name": "Annihilape SSP 100"
           }
         ]
       },
       {
         "name": "Trainer",
-        "count": 35,
+        "count": 30,
         "cards": [
           {
-            "name": "Lillie's Determination",
-            "qty": 4
+            "qty": 4,
+            "name": "Ciphermaniac's Codebreaking TEF 145"
           },
           {
-            "name": "Boss's Orders",
-            "qty": 3
+            "qty": 4,
+            "name": "Lillie's Determination MEG 119"
           },
           {
-            "name": "Judge",
-            "qty": 2
+            "qty": 1,
+            "name": "Carmine TWM 145"
           },
           {
-            "name": "Cyrano",
-            "qty": 1
+            "qty": 4,
+            "name": "Poké Pad POR 81"
           },
           {
-            "name": "Black Belt's Training",
-            "qty": 1
+            "qty": 4,
+            "name": "Ultra Ball MEG 131"
           },
           {
-            "name": "Buddy-Buddy Poffin",
-            "qty": 4
+            "qty": 4,
+            "name": "Wondrous Patch PFL 94"
           },
           {
-            "name": "Ultra Ball",
-            "qty": 4
+            "qty": 1,
+            "name": "Secret Box TWM 163"
           },
           {
-            "name": "N's PP Up",
-            "qty": 4
+            "qty": 1,
+            "name": "Night Stretcher ASC 196"
           },
           {
-            "name": "Poké Pad",
-            "qty": 2
+            "qty": 1,
+            "name": "Sacred Ash DRI 168"
           },
           {
-            "name": "Night Stretcher",
-            "qty": 2
+            "qty": 1,
+            "name": "Switch MEG 130"
           },
           {
-            "name": "Special Red Card",
-            "qty": 1
+            "qty": 1,
+            "name": "Powerglass SFA 63"
           },
           {
-            "name": "Secret Box",
-            "qty": 1
-          },
-          {
-            "name": "Binding Mochi",
-            "qty": 2
-          },
-          {
-            "name": "Team Rocket's Watchtower",
-            "qty": 2
-          },
-          {
-            "name": "Gravity Mountain",
-            "qty": 1
-          },
-          {
-            "name": "N's Castle",
-            "qty": 1
+            "qty": 4,
+            "name": "Academy at Night SFA 54"
           }
         ]
       },
       {
         "name": "Energy",
-        "count": 8,
+        "count": 10,
         "cards": [
           {
-            "name": "Basic Darkness Energy",
-            "qty": 8
+            "qty": 4,
+            "name": "Basic Psychic Energy"
+          },
+          {
+            "qty": 4,
+            "name": "Telepathic Psychic Energy POR 88"
+          },
+          {
+            "qty": 2,
+            "name": "Boomerang Energy TWM 166"
           }
         ]
       }
     ],
     "legal": {
-      "status": "Lista acreditada en evento oficial presencial post-DLR, elegible por configuración; comprobación de impresiones y erratas de las cartas físicas pendiente.",
-      "format": "H/I/J, TEF–DLR, DLR legal desde 20/11/2026",
-      "note": "Lista completa 17/35/8 en Limitless. Catálogo NEXO 02/11 y Atlas no incluyen DLR. Básicas permitidas con cualquier impresión; otras impresiones deben cumplir regulación o reimpresión equivalente. Comprobar promos/erratas antes del torneo."
+      "status": "Provisional, no certificada",
+      "format": "H/I/J TEF–DLR",
+      "note": "Lista Gdańsk, no Stuttgart. Auditoría individual pendiente."
     }
   },
   "alternatives": [
+    {
+      "id": "ns-zoroark-laic-2026",
+      "name": "N'S ZOROARK EX / ZEKROM DE N — Vinícius Fernandez, LAIC 1.º",
+      "use": "Campeón LAIC, alternativa acreditada",
+      "confidence": "Media-alta"
+    },
     {
       "id": "dragapult",
       "name": "Dragapult ex",
@@ -186,30 +193,30 @@
   ],
   "deckToBeat": {
     "name": "Dragapult ex (familia)",
-    "fieldShare": 29.63,
-    "fieldCount": 784,
-    "day2Count": 152,
-    "day2Share": 32.07,
-    "top8": 5,
-    "top16": 6,
-    "source": "https://limitlesstcg.com/tournaments/574/statistics",
+    "fieldShare": 20.8,
+    "fieldCount": null,
+    "day2Count": null,
+    "day2Share": null,
+    "top8": null,
+    "top16": null,
+    "source": "https://poketrainingcamp.com/artigos/em-alta-2026-11-29/",
     "plan": "Desarrollar Dragapult ex, presionar al Activo y repartir contadores en Banca para KO múltiples y control de Premios.",
     "weaknesses": [
       "Presionar Dreepy/Drakloak antes de evolución.",
       "Disrupción de mano y tempo para frenar turnos de daño distribuido.",
       "Proteger Pokémon de apoyo de Banca y no regalar rutas de KO múltiples."
     ],
-    "winrate": "No auditado: conversión Day2 152/784 = 19.39%, no winrate.",
-    "conversion": "LAIC 152/784 = 19.39% a Day2, 5/8 Top8 y 6/16 Top16; 784/2646 = 29.63% field."
+    "winrate": "No auditado",
+    "conversion": "Stuttgart 27.2% Day2; LAIC 19.4% y 5/8 Top8"
   },
   "matchups": [
     {
-      "vs": "Dragapult ex",
+      "vs": "Dragapult",
       "priority": "máxima",
-      "confidence": "media"
+      "confidence": "baja"
     },
     {
-      "vs": "Basic Box",
+      "vs": "N's Zoroark",
       "priority": "alta",
       "confidence": "baja"
     },
@@ -219,13 +226,13 @@
       "confidence": "baja"
     },
     {
-      "vs": "Slowking",
-      "priority": "media",
+      "vs": "Basic Box",
+      "priority": "alta",
       "confidence": "baja"
     },
     {
-      "vs": "Talonflame Dusknoir",
-      "priority": "media",
+      "vs": "Mega Lucario",
+      "priority": "alta",
       "confidence": "baja"
     }
   ],
